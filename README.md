@@ -34,7 +34,7 @@ digital-trust-compliance-landscape/
 └── reports/ # 合规更新月报以及年度盘点等相关时间节点专题
 
 #### 卡片 Schema 
-[Norm Card Template with Example](docs/Norm Card Template with Example.md)
+[Norm Card Template with Example](<docs/Norm Card Template with Example.md>)
 
 
 #### 设计决策迭代记录 
