@@ -23,6 +23,7 @@
 
 #### Structure
 
+```
 digital-trust-compliance-landscape/  
 ├── README.md  
 ├── LICENSE.md 
@@ -32,6 +33,7 @@ digital-trust-compliance-landscape/
 ├── norms/ # 规范卡片库  
 │ └── id.md # 每个norm一张卡，结构化数据在 frontmatter
 └── reports/ # 合规更新月报以及年度盘点等相关时间节点专题
+```
 
 #### 卡片 Schema 
 [Norm Card Template with Example](<docs/Norm Card Template with Example.md>)
